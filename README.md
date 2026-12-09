@@ -35,8 +35,26 @@ Dataset documentation and the scope of interpretation are provided in the [Data 
 | [Results and Discussion](Results-and-Discussion.docx) | Standalone editable results and discussion |
 | [Statistical Methods Guide](Statistical-Methods-Guide.pdf) | Statistical methods, assumptions, inputs, outputs and interpretation |
 | [One-Page Research Summary](One-Page-Research-Summary.pdf) | Concise overview of the study design, selected estimates and hypothesis decisions |
+| [Survey Responses](Appendices/Survey-Responses.xlsx) | Dataset containing the 328 survey records used in the study |
 | [References](References.bib) | Bibliographic records and DOI links |
 | [Data Provenance Statement](Data-Provenance-Statement.md) | Dataset documentation, processing and scope of interpretation |
+
+## Dataset
+
+The [Survey Responses Workbook](Appendices/Survey-Responses.xlsx) contains the 328 records forming the baseline population for the statistical analysis.
+
+The dataset comprises:
+
+| Dataset characteristic | Details |
+|---|---|
+| Total records | 328 |
+| Questionnaire items | 63 |
+| Demographic variables | 4 |
+| Constructs | 6 |
+| Research design | Cross-sectional |
+| File format | Microsoft Excel (.xlsx) |
+
+Questionnaire wording, variable definitions, scoring conventions, applicability rules and data processing procedures are documented in the accompanying appendices and methodology.
 
 ## Repository Organization
 
@@ -52,10 +70,12 @@ The [Tables](Tables/) directory contains 12 numbered research tables, full-preci
 
 The [Appendices](Appendices/) directory contains supporting research materials, including:
 
+- [Survey Responses Workbook](Appendices/Survey-Responses.xlsx).
 - Original questionnaire.
 - Original hypothesis statements.
 - Questionnaire codebook and scoring documentation.
 - [Statistical Results Workbook](Appendices/Statistical-results.xlsx).
+- [Data Quality Audit Workbook](Appendices/Data-quality-audit.xlsx).
 - [Supplementary Statistical Results](Appendices/Supplementary-Results/).
 - [Methodology Documentation](Appendices/Methodology.md).
 - [Source Correction Notes](Appendices/Source-Correction-Notes.md).
@@ -101,9 +121,11 @@ Primary and robustness results are distinguished throughout the research documen
 
 The analytical workflow incorporates response completeness checks, duplicate-pattern assessment, scoring consistency checks, questionnaire applicability rules and sensitivity analyses.
 
+The repository provides the survey response dataset alongside statistical results, questionnaire documentation, methodology, data quality assessments and supplementary analytical outputs to facilitate examination of the reported findings.
+
 Original source materials, statistical scripts, analytical outputs and historical verification records are retained in the project workspace.
 
-The repository contains academic research deliverables and de-identified or aggregate supporting materials. Participant-level source materials are maintained separately under controlled access.
+Access to identifiable or confidential source materials remains controlled. Dataset provenance and associated limitations are documented separately in the [Data Provenance Statement](Data-Provenance-Statement.md).
 
 The [Submission Verification Record](Appendices/Submission-Verification.md) documents the completed verification procedures and subsequent corrections.
 
