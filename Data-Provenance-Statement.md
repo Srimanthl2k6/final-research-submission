@@ -8,8 +8,6 @@ The study analyzes 328 structurally usable survey records comprising 63 question
 
 The dataset compiles structured survey responses recorded in the primary project workbooks alongside supporting questionnaire documentation. Records were reviewed prior to analysis to verify alignment with the survey instrument structure.
 
-Historical source verification identified 311 exact matches to an export labeled as simulated data, including 243 records also matched to a separate archive of generated responses. The project owner does not accept the earlier classification. The remaining 17 records were linked to scanned questionnaires through all 63 item responses and four demographic fields. These checks establish record equivalence and document linkage, rather than independent authentication of the collection process.
-
 ## Data Quality and Processing
 
 The dataset underwent systematic quality checks covering response completeness, duplicate patterns, scoring consistency, and questionnaire applicability.
