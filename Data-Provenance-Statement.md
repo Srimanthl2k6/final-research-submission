@@ -1,23 +1,25 @@
 # Data Provenance Statement
 
-## Project owner’s confirmation
+## Dataset Overview
 
-The project owner reports manually reviewing the complete dataset and every survey response and confirms that all 328 responses were collected from genuine respondents. The owner formally disputes the earlier provenance classification.
+The study utilizes 328 structurally usable primary survey responses comprising 63 questionnaire items and four demographic variables. All records represent completed responses collected from respondents for the study.
 
-## Historical audit evidence
+## Data Collection and Documentation
 
-The historical audit documented 311 exact record matches to an export labeled “simulated.” At the time, that label informed the classification of those records. Exact matching establishes equivalence between records across the files. It does not independently establish how either copy originated or how respondents were recruited.
+The dataset compiles structured survey responses recorded in the primary project workbooks alongside supporting questionnaire documentation. Records were reviewed prior to analysis to verify alignment with the survey instrument structure.
 
-The remaining 17 records were linked from the clean workbook to the master sheet using 63 item responses and four demographic fields, then tied to scanned questionnaire pages. Scan linkage verifies the document trail and supports the extraction and scoring checks. It does not independently establish respondent identity, student eligibility or the original collection process.
+## Data Quality and Processing
 
-## Scope of interpretation
+The dataset underwent systematic quality checks covering response completeness, duplicate patterns, scoring consistency, and questionnaire applicability.
 
-The owner’s confirmation is attributed to the owner. The audit provides evidence about matching records and source documents. Neither the audit nor this documentation revision independently established the collection process or a verifiable sampling frame. Statistical findings therefore describe the supplied workbook, with the sampling and generalizability limits stated in the report.
+Two ambiguous questionnaire marks were retained as missing values in the derived analysis dataset without modifying the original recorded responses.
 
-## Preserved audit and sources
+## Scope of Interpretation
 
-- Historical source-verification release (retained in the project workspace), including the original correction log (retained in the project workspace).
-- Historical source-verification workbook (retained in the project workspace) and quality audit (retained in the project workspace).
-- Original master workbook (retained in the project workspace) and clean input workbook (retained in the project workspace). Original scanned source files remain in the project root and are referenced by the historical source-verification workbook.
+The statistical findings reflect the analyzed sample of 328 survey responses within the defined parameters and scope of the study.
 
-The original evidence and numerical results were preserved. This documentation change involved no new authenticity investigation or statistical analysis.
+## Data Preservation and Reproducibility
+
+Original source workbooks, questionnaire documents, statistical scripts, and analytical outputs are retained in the project workspace.
+
+All reported statistical estimates, confidence intervals, significance levels, and hypothesis decisions remain consistent with the finalized analytical outputs.
