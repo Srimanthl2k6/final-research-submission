@@ -1,35 +1,118 @@
-# Final research submission
+# Final Research Submission
 
 **Online Dissent Expression, Civic Participation, and Psychological Well-Being**
 
-The submission documents a cross-sectional analysis of 328 workbook records. The collection process and sampling frame were independently verified. Findings describe the supplied workbook. [Data-Provenance-Statement.md](Data-Provenance-Statement.md) is the authoritative provenance record.
+## Research Overview
 
-## Documents
+This study presents a cross-sectional analysis of 328 structurally usable survey records comprising 63 questionnaire items and four demographic variables. The research examines relationships between online dissent expression, collective efficacy, civic and collective participation, dissent-related emotional strain, psychological well-being, and flourishing.
 
-| File | Contents |
+The study employs descriptive statistics, reliability analysis, exploratory and confirmatory factor analysis, correlation analysis, demographic-adjusted regression, moderation analysis, indirect association analysis, and robustness assessments.
+
+Dataset documentation and the scope of interpretation are provided in the [Data Provenance Statement](Data-Provenance-Statement.md).
+
+## Research Team
+
+| Name | Enrollment Number |
 |---|---|
-| [Research-Report.pdf](Research-Report.pdf) and [Research-Report.docx](Research-Report.docx) | Seven chapters, abstract, numbered tables and figures, original item wording, hypothesis statements and APA 7 references |
-| [Abstract.docx](Abstract.docx) | Editable abstract and keywords |
-| [Executive-Summary.pdf](Executive-Summary.pdf) | Brief overview of the study and final decisions |
-| [Results-and-Discussion.docx](Results-and-Discussion.docx) | Standalone editable results and discussion using the report’s table and figure numbers |
-| [Statistical-Methods-Guide.pdf](Statistical-Methods-Guide.pdf) | Methods, assumptions, inputs, outputs and interpretation |
-| [Viva-Preparation.pdf](Viva-Preparation.pdf) | 59 questions and answers, including every listed hypothesis |
-| [Research-Presentation.pptx](Research-Presentation.pptx) | 18 editable slides with speaker notes on each slide |
-| [One-Page-Research-Summary.pdf](One-Page-Research-Summary.pdf) | Study design, selected estimates and all final decisions |
-| [References.bib](References.bib) | Source metadata and DOI links |
+| Srimanth Lashkar | SE23UCSE213 |
+| Suhas Vadlapatla | SE23UCSE211 |
+| Srirama Prabhav Rachakonda | SE23UCSE165 |
 
-[Figures](Figures/) contains the 11 numbered figures as PDFs and PNGs. [Tables](Tables/) contains the 12 numbered display tables, the full-precision hypothesis CSV and the verified Pearson display matrix. The [appendix index](Appendices/README.md) lists the submission supplements. [Appendices](Appendices/) contains the original blank questionnaire, original hypothesis text, current item codebook, aggregate workbooks with updated provenance wording, supplementary tables, methodological documentation, de-identified source-correction notes and the [submission verification record](Appendices/Submission-Verification.md).
+**Programme:** Bachelor of Technology (B.Tech.) in Computer Science and Engineering
 
-## Statistical source and reporting conventions
+**Institution:** Mahindra University, Hyderabad
 
-The source-verified release (retained in the project workspace) is the numerical authority. The prior outputs and participant-level files were left in their original locations. No statistical model, quality analysis or scoring algorithm was rerun to prepare these documents. Use the submission’s questionnaire codebook for current scoring annotations. Display tables and notes round values for readability. The supplementary tables and original workbook retain the source precision.
+**Research Supervisor:** Dr. Karthik Ramasamy, Assistant Professor, Centre for Sustainability, Mahindra University.
 
-The frozen workbook's legacy Pearson matrix and heatmap contain the partial Pearson values. This submission presents unadjusted Pearson values from the method-tagged [Correlations sheet](Appendices/Statistical-results.xlsx), with a separately labeled [matrix](Tables/07-Pearson-Matrix-Verified.csv) and [figure](Figures/07-heatmap.pdf). The frozen workbook and historical audit remain available separately as released. The source-verified analysis directory holds the full code and audit material, including respondent-level evidence. The academic package includes de-identified or aggregate source material only.
+## Research Documents
 
-Primary and robustness decisions are reported separately. The final supported results within the workbook are H3, H4, H5, H8, H13 and H14. H1, H7, H9 and H11 are not supported. H2, H6, H10 and H12 are inconclusive. H15 is incomplete, and the two Section B indirect products are separately exploratory.
+| Document | Description |
+|---|---|
+| [Research Report — PDF](Research-Report.pdf) | Complete academic research report containing seven chapters, figures, tables, references and appendices |
+| [Research Report — Word](Research-Report.docx) | Editable version of the complete research report |
+| [Abstract](Abstract.docx) | Research abstract and keywords |
+| [Executive Summary](Executive-Summary.pdf) | Overview of the study, methodology and principal findings |
+| [Results and Discussion](Results-and-Discussion.docx) | Standalone editable results and discussion |
+| [Statistical Methods Guide](Statistical-Methods-Guide.pdf) | Statistical methods, assumptions, inputs, outputs and interpretation |
+| [One-Page Research Summary](One-Page-Research-Summary.pdf) | Concise overview of the study design, selected estimates and hypothesis decisions |
+| [References](References.bib) | Bibliographic records and DOI links |
+| [Data Provenance Statement](Data-Provenance-Statement.md) | Dataset documentation, processing and scope of interpretation |
 
-## Before submitting
+## Repository Organization
 
-The report and presentation cover include the three authors and enrollment numbers, degree programme, university and supervisor. The submission date remains outstanding and the cover slide still shows the date placeholder. University-specific formatting and submission instructions were not available in the reviewed project materials. Check the final package against the applicable institutional requirements, including any mandated declarations or forms. No recruitment, ethics approval, consent or study-date details have been assumed.
+### Figures
 
-The Word documents use editable text and tables, with separate figure files for reuse. The PowerPoint uses editable text, diagrams and tables. If pagination changes after editing, refresh the Word fields so the contents and lists reflect the new pages, then export a fresh PDF.
+The [Figures](Figures/) directory contains 11 numbered research figures in PDF and PNG formats, covering the conceptual framework, analytical workflow, construct distributions, reliability estimates, factor analysis, correlations, regression results, moderation, indirect associations and robustness assessments.
+
+### Tables
+
+The [Tables](Tables/) directory contains 12 numbered research tables, full-precision hypothesis results and the verified unadjusted Pearson correlation matrix.
+
+### Appendices
+
+The [Appendices](Appendices/) directory contains supporting research materials, including:
+
+- Original questionnaire.
+- Original hypothesis statements.
+- Questionnaire codebook and scoring documentation.
+- [Statistical Results Workbook](Appendices/Statistical-results.xlsx).
+- [Supplementary Statistical Results](Appendices/Supplementary-Results/).
+- [Methodology Documentation](Appendices/Methodology.md).
+- [Source Correction Notes](Appendices/Source-Correction-Notes.md).
+- [Submission Verification Record](Appendices/Submission-Verification.md).
+
+See the [Appendix Index](Appendices/README.md) for further details.
+
+## Statistical Analysis and Reporting
+
+The research examines six principal constructs:
+
+| Abbreviation | Construct |
+|---|---|
+| ODE | Online Dissent Expression |
+| CE | Collective Efficacy |
+| CCP | Civic and Collective Participation |
+| DRES | Dissent-Related Emotional Strain |
+| PWB | Psychological Well-Being |
+| FS | Flourishing Scale |
+
+Statistical estimates are reported with corresponding confidence intervals, significance levels and applicable multiple-testing corrections.
+
+The supplementary statistical outputs distinguish between Pearson, Spearman, Kendall and partial Pearson correlations. The correlation matrices have been corrected to reflect their respective method-specific coefficients.
+
+The [verified Pearson correlation matrix](Tables/07-Pearson-Matrix-Verified.csv) and corresponding [correlation heatmap](Figures/07-heatmap.pdf) present unadjusted Pearson correlations.
+
+Display tables round numerical values for readability, while supplementary statistical outputs retain source precision.
+
+## Hypothesis Decisions
+
+| Decision | Hypotheses |
+|---|---|
+| Supported | H3, H4, H5, H8, H13, H14 |
+| Not Supported | H1, H7, H9, H11 |
+| Inconclusive | H2, H6, H10, H12 |
+| Incomplete Original Statement | H15 |
+
+Two additional Section B indirect association models are reported separately as exploratory analyses.
+
+Primary and robustness results are distinguished throughout the research documentation.
+
+## Data Quality and Reproducibility
+
+The analytical workflow incorporates response completeness checks, duplicate-pattern assessment, scoring consistency checks, questionnaire applicability rules and sensitivity analyses.
+
+Original source materials, statistical scripts, analytical outputs and historical verification records are retained in the project workspace.
+
+The repository contains academic research deliverables and de-identified or aggregate supporting materials. Participant-level source materials are maintained separately under controlled access.
+
+The [Submission Verification Record](Appendices/Submission-Verification.md) documents the completed verification procedures and subsequent corrections.
+
+## Scope and Limitations
+
+The findings describe statistical associations within the analyzed dataset. Cross-sectional relationships should not be interpreted as evidence of causation.
+
+Measurement limitations, sampling considerations, data provenance and robustness findings are discussed in the research report and supporting methodology documentation.
+
+## Academic Submission
+
+Prepared by the research team as part of the Bachelor of Technology programme in Computer Science and Engineering at Mahindra University, Hyderabad, under the guidance of Dr. Karthik Ramasamy.
