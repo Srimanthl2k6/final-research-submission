@@ -1,0 +1,16 @@
+Test,Primary n,Primary criterion,Grid meets rule,Final decision
+H1,328,Not met,0/35,Not supported
+H2,328,Met,21/35,Inconclusive
+H3,319,Met,35/35,Supported
+H4,319,Met,35/35,Supported
+H5,319,Met,35/35,Supported
+H6,328,Met,21/35,Inconclusive
+H7,328,Not met,0/35,Not supported
+H8,328,Met,35/35,Supported
+H9,328,Not met,0/35,Not supported
+H10,328,Met,21/35,Inconclusive
+H11,328,Not met,0/35,Not supported
+H12,328,Met,14/35,Inconclusive
+H13,319,Met,35/35,Supported
+H14,319,Met,35/35,Supported
+H15,—,Not testable,—,Incomplete

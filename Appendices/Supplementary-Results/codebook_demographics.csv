@@ -1,0 +1,5 @@
+workbook_field,pdf_field,analysis_coding,notes
+Age,Age (in years),Integer years,No eligibility threshold stated
+Gender,Gender,Male / Female / Other / Prefer not to say,Sparse levels pooled only for adjustment
+Branch / discipline,Branch / discipline of study,Free text,Exact BBA labels harmonized for adjustment
+Study level,Current level of study,Undergraduate (UG) / Postgraduate (PG) / PhD,Categorical

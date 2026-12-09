@@ -1,0 +1,4 @@
+"row","minimum","Q1","median","Q3","maximum"
+"Maximum run length",2,4,6,8,55
+"Within-record response SD scaled to unit intervals",0,0.255624127053421,0.298545239165163,0.341821735439213,0.486574462807964
+"Robust composite profile distance squared",0.284620451502458,2.35560624260048,3.96593593386973,6.51121016188423,32.9926252199217

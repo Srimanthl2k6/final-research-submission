@@ -1,0 +1,5 @@
+category,n,interpretation
+Exact matches to labeled export,311,Records matched exactly across the two files. See Data-Provenance-Statement.md for the provenance record and limits of inference.
+Scan linked,17,"Unique 67-field links to master, tied to scanned page ranges and 134 clear marks. This establishes document linkage."
+Independent respondent authentications documented,0,Document linkage does not authenticate respondent identity.
+Original and derived records retained,328,Two ambiguous Section F item cells only are blank in the derived data.

@@ -1,0 +1,9 @@
+"outcome","group","status","groups","df1","df2","F","p","n","delta_r_squared","p_holm"
+"PWB","age","estimated","All eligible adjustment groups",1,309,0.335258807322471,0.563000631078985,328,0.0015158895819084,1
+"PWB","gender_adj","estimated","Eligible groups Female; Male",1,300,0.337338337306254,0.561805679879584,318,0.00124875642424607,1
+"PWB","level_adj","estimated","Eligible groups Postgraduate (PG); Undergraduate (UG)",1,300,0.813617466231337,0.367776511481558,318,0.00728006518531607,1
+"PWB","branch_adj","estimated","Eligible groups Biotechnology; Business Administration; Civil Engineering; Computer Science and Engineering; Design; Economics; Law; Mechanical Engineering",7,234,0.98191344149306,0.44505118458176,255,0.0333417877371672,1
+"FS","age","estimated","All eligible adjustment groups",1,309,0.0473492327806674,0.827885345274714,328,0.000192307775570999,1
+"FS","gender_adj","estimated","Eligible groups Female; Male",1,300,0.883472772187482,0.348008454750654,318,0.00319227794904291,1
+"FS","level_adj","estimated","Eligible groups Postgraduate (PG); Undergraduate (UG)",1,300,2.84499530322973,0.0926983860659368,318,0.0075197469947899,0.741587088527494
+"FS","branch_adj","estimated","Eligible groups Biotechnology; Business Administration; Civil Engineering; Computer Science and Engineering; Design; Economics; Law; Mechanical Engineering",7,234,0.772199949770113,0.611184853382644,255,0.0200386098132573,1

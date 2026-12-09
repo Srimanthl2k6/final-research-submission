@@ -1,0 +1,7 @@
+sample,state,Freq
+exact export match,dissent with reported strain,296
+scan linked,dissent with reported strain,12
+exact export match,dissent without reported strain,10
+scan linked,dissent without reported strain,1
+exact export match,no reported dissent,5
+scan linked,no reported dissent,4

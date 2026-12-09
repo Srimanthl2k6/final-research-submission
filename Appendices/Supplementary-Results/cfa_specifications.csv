@@ -1,0 +1,17 @@
+"model","syntax","population","coding"
+"CE1","CE =~ Q14 + Q15 + Q16 + Q17 + Q18 + Q19 + Q20 + Q21 + Q22 + Q23","Supplied workbook","Numeric workbook coding"
+"DRES1","DRES =~ Q36 + Q37 + Q38 + Q39 + Q40 + Q41 + Q42 + Q43 + Q44 + Q45","Dissenters","Numeric workbook coding"
+"PWB1","PWB =~ Q46 + Q47 + Q48 + Q49 + Q50 + Q51 + Q52 + Q53 + Q54 + Q55","Supplied workbook","Numeric workbook coding"
+"DRES2","Exhaustion =~ Q36 + Q37 + Q38 + Q39 + Q40 + Q41 + Q42
+Tension =~ Q43 + Q44 + Q45","Dissenters","Numeric workbook coding"
+"DRES1_all","DRES =~ Q36 + Q37 + Q38 + Q39 + Q40 + Q41 + Q42 + Q43 + Q44 + Q45","Supplied workbook","Numeric workbook coding"
+"DRES2_all","Exhaustion =~ Q36 + Q37 + Q38 + Q39 + Q40 + Q41 + Q42
+Tension =~ Q43 + Q44 + Q45","Supplied workbook","Numeric workbook coding"
+"FS1","FS =~ Q56 + Q57 + Q58 + Q59 + Q60 + Q61 + Q62 + Q63","Supplied workbook","Listwise complete Section F items"
+"WB1","Wellbeing =~ Q46 + Q47 + Q48 + Q49 + Q50 + Q51 + Q52 + Q53 + Q54 + Q55 + Q56 + Q57 + Q58 + Q59 + Q60 + Q61 + Q62 + Q63","Supplied workbook","Listwise complete Section F items"
+"WB2","PWB =~ Q46 + Q47 + Q48 + Q49 + Q50 + Q51 + Q52 + Q53 + Q54 + Q55
+FS =~ Q56 + Q57 + Q58 + Q59 + Q60 + Q61 + Q62 + Q63","Supplied workbook","Listwise complete Section F items"
+"REF4","CE =~ Q14 + Q15 + Q16 + Q17 + Q18 + Q19 + Q20 + Q21 + Q22 + Q23
+DRES =~ Q36 + Q37 + Q38 + Q39 + Q40 + Q41 + Q42 + Q43 + Q44 + Q45
+PWB =~ Q46 + Q47 + Q48 + Q49 + Q50 + Q51 + Q52 + Q53 + Q54 + Q55
+FS =~ Q56 + Q57 + Q58 + Q59 + Q60 + Q61 + Q62 + Q63","Dissenters","Listwise complete Section F items"

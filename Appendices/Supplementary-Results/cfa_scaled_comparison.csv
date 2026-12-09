@@ -1,0 +1,4 @@
+"restricted","expanded","df","chi_square","p","status"
+"DRES1","DRES2",1,1.904407788,0.167585776028799,"Estimated, unit factor correlation is a boundary"
+"WB1","WB2",1,38.785734786,4.72971745255254e-10,"Estimated, unit factor correlation is a boundary"
+"DRES1_all","DRES2_all",1,1.6844983283,0.194327801220438,"Estimated, unit factor correlation is a boundary"

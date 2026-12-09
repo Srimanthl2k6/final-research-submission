@@ -1,0 +1,11 @@
+Test,Model contrast,n,b,95% CI,Holm p,Final decision
+H1,ODE → PWB,328,0.013,"[−0.119, 0.144]",.849,Not supported
+H2,ODE → FS,328,−0.302,"[−0.481, −0.124]",.002,Inconclusive
+H3,ODE → DRES,319,0.377,"[0.258, 0.496]",8.6e-09,Supported
+H4,DRES → PWB,319,−0.363,"[−0.470, −0.255]",1e-09,Supported
+H5,DRES → FS,319,−0.665,"[−0.823, −0.506]",3.6e-14,Supported
+H6,CE → PWB,328,0.318,"[0.179, 0.457]",3.7e-05,Inconclusive
+H7,CE → FS,328,0.069,"[−0.083, 0.220]",.750,Not supported
+H8,ODE → CCP,328,0.651,"[0.583, 0.720]",8.6e-52,Supported
+H9,CCP → PWB,328,−0.057,"[−0.204, 0.091]",.750,Not supported
+H10,CCP → FS,328,−0.429,"[−0.628, −0.229]",9.4e-05,Inconclusive
