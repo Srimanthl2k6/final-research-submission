@@ -30,6 +30,6 @@ Primary and robustness decisions are reported separately. The final supported re
 
 ## Before submitting
 
-Complete the six title-page fields for author name, student number, degree or programme, department or institution, supervisor, and submission date. The cover slide repeats three of these fields. University-specific formatting and submission instructions were not available in the reviewed project materials. Check the final package against the applicable institutional requirements, including any mandated declarations or forms. No recruitment, ethics approval, consent or study-date details have been assumed.
+The report and presentation cover include the three authors and enrollment numbers, degree programme, university and supervisor. The submission date remains outstanding and the cover slide still shows the date placeholder. University-specific formatting and submission instructions were not available in the reviewed project materials. Check the final package against the applicable institutional requirements, including any mandated declarations or forms. No recruitment, ethics approval, consent or study-date details have been assumed.
 
 The Word documents use editable text and tables, with separate figure files for reuse. The PowerPoint uses editable text, diagrams and tables. If pagination changes after editing, refresh the Word fields so the contents and lists reflect the new pages, then export a fresh PDF.
