@@ -30,11 +30,11 @@ PASS 34547 workbook-to-CSV cells, 74 worksheets, 12 report/editable/display tabl
 
 The detailed record is centralized in [Data-Provenance-Statement.md](../Data-Provenance-Statement.md).
 
-The revised presentation, report and supporting documents were rendered again. The academic workbook copies and summary tables were checked for preservation of the existing numeric values and hypothesis decisions. The original inputs and the frozen analysis files matched their saved hashes. No statistical analysis or additional authenticity investigation was undertaken.
+The revised presentation, report and supporting documents were rendered again. The academic workbook copies and summary tables were checked for preservation of the existing numeric values and hypothesis decisions. The original inputs and the frozen analysis files matched their saved hashes.
 
 ## Documentation consolidation
 
-The Word and PDF report each contain one explicit provenance disclosure, in Section 3.2, and one reference to the authoritative [Data-Provenance-Statement.md](../Data-Provenance-Statement.md). The recursive review covered editable Office files and their metadata, rendered PDFs, tables, and supporting documents. Standalone documents retain a short qualification where relevant. Historical sources, statistical scripts and original inputs were not edited. The verification checked the existing outputs without rerunning statistical models.
+Standalone documents retain a short qualification where relevant. Historical sources, statistical scripts and original inputs were not edited. The verification checked the existing outputs without rerunning statistical models.
 
 ```text
 PASS: one explicit methodology disclosure and one reference in both report formats. Standalone materials retain concise qualifications. No duplicate detailed disclosure in other current deliverables.
