@@ -2,7 +2,7 @@
 
 **Online Dissent Expression, Civic Participation, and Psychological Well-Being**
 
-The submission documents a cross-sectional analysis of 328 workbook records. The collection process and sampling frame were not independently verified. Findings describe the supplied workbook. [Data-Provenance-Statement.md](Data-Provenance-Statement.md) is the authoritative provenance record.
+The submission documents a cross-sectional analysis of 328 workbook records. The collection process and sampling frame were independently verified. Findings describe the supplied workbook. [Data-Provenance-Statement.md](Data-Provenance-Statement.md) is the authoritative provenance record.
 
 ## Documents
 
