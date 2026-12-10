@@ -1,11 +1,11 @@
 Test,Model contrast,n,b,95% CI,Holm p,Final decision
-H1,ODE → PWB,328,0.013,"[−0.119, 0.144]",.849,Not supported
-H2,ODE → FS,328,−0.302,"[−0.481, −0.124]",.002,Inconclusive
-H3,ODE → DRES,319,0.377,"[0.258, 0.496]",8.6e-09,Supported
-H4,DRES → PWB,319,−0.363,"[−0.470, −0.255]",1e-09,Supported
-H5,DRES → FS,319,−0.665,"[−0.823, −0.506]",3.6e-14,Supported
-H6,CE → PWB,328,0.318,"[0.179, 0.457]",3.7e-05,Inconclusive
-H7,CE → FS,328,0.069,"[−0.083, 0.220]",.750,Not supported
-H8,ODE → CCP,328,0.651,"[0.583, 0.720]",8.6e-52,Supported
-H9,CCP → PWB,328,−0.057,"[−0.204, 0.091]",.750,Not supported
-H10,CCP → FS,328,−0.429,"[−0.628, −0.229]",9.4e-05,Inconclusive
+H1,ODE → PWB,292,−0.074,"[−0.193, 0.045]",.222,Not supported
+H2,ODE → FS,292,−0.148,"[−0.321, 0.026]",.190,Not supported
+H3,ODE → DRES,289,0.303,"[0.177, 0.428]",1.6e-05,Supported
+H4,DRES → PWB,289,−0.389,"[−0.498, −0.280]",1.2e-10,Supported
+H5,DRES → FS,289,−0.568,"[−0.732, −0.404]",3.4e-10,Supported
+H6,CE → PWB,292,0.124,"[0.016, 0.231]",.087,Not supported
+H7,CE → FS,292,0.140,"[−0.021, 0.300]",.111,Not supported
+H8,ODE → CCP,292,0.605,"[0.533, 0.677]",5.1e-42,Supported
+H9,CCP → PWB,292,−0.138,"[−0.280, 0.003]",.111,Not supported
+H10,CCP → FS,292,−0.244,"[−0.453, −0.036]",.087,Not supported

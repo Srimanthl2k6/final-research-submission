@@ -1,39 +1,38 @@
 "sample","field","category","n","percentage"
-"Supplied workbook","age","17",5,1.52439024390244
-"Supplied workbook","age","18",62,18.9024390243902
-"Supplied workbook","age","19",46,14.0243902439024
-"Supplied workbook","age","20",37,11.280487804878
-"Supplied workbook","age","21",56,17.0731707317073
-"Supplied workbook","age","22",42,12.8048780487805
-"Supplied workbook","age","23",49,14.9390243902439
-"Supplied workbook","age","24",7,2.13414634146341
-"Supplied workbook","age","25",2,0.609756097560976
-"Supplied workbook","age","26",7,2.13414634146341
-"Supplied workbook","age","27",10,3.04878048780488
-"Supplied workbook","age","28",3,0.914634146341463
-"Supplied workbook","age","31",2,0.609756097560976
-"Supplied workbook","gender","Female",137,41.7682926829268
-"Supplied workbook","gender","Male",181,55.1829268292683
-"Supplied workbook","gender","Other",3,0.914634146341463
-"Supplied workbook","gender","Prefer not to say",7,2.13414634146341
-"Supplied workbook","discipline","BBA",11,3.35365853658537
-"Supplied workbook","discipline","BBA (digital technologies)",1,0.304878048780488
-"Supplied workbook","discipline","BBA / E&FB",1,0.304878048780488
-"Supplied workbook","discipline","BBA EFB",2,0.609756097560976
-"Supplied workbook","discipline","BBA in entrepreneurship & family business",1,0.304878048780488
-"Supplied workbook","discipline","BBA infrastructure management",1,0.304878048780488
-"Supplied workbook","discipline","Biotechnology",43,13.109756097561
-"Supplied workbook","discipline","Business Administration",22,6.70731707317073
-"Supplied workbook","discipline","Civil Engineering",26,7.92682926829268
-"Supplied workbook","discipline","Computer Science and Engineering",27,8.23170731707317
-"Supplied workbook","discipline","Data Science",19,5.79268292682927
-"Supplied workbook","discipline","Design",37,11.280487804878
-"Supplied workbook","discipline","Economics",33,10.0609756097561
-"Supplied workbook","discipline","Electronics and Communication Engineering",19,5.79268292682927
-"Supplied workbook","discipline","Finance",16,4.8780487804878
-"Supplied workbook","discipline","Law",26,7.92682926829268
-"Supplied workbook","discipline","Mechanical Engineering",24,7.31707317073171
-"Supplied workbook","discipline","Psychology",19,5.79268292682927
-"Supplied workbook","level","PhD",10,3.04878048780488
-"Supplied workbook","level","Postgraduate (PG)",32,9.75609756097561
-"Supplied workbook","level","Undergraduate (UG)",286,87.1951219512195
+"Moderately filtered workbook","age","17",4,1.36986301369863
+"Moderately filtered workbook","age","18",54,18.4931506849315
+"Moderately filtered workbook","age","19",40,13.6986301369863
+"Moderately filtered workbook","age","20",32,10.958904109589
+"Moderately filtered workbook","age","21",48,16.4383561643836
+"Moderately filtered workbook","age","22",38,13.013698630137
+"Moderately filtered workbook","age","23",48,16.4383561643836
+"Moderately filtered workbook","age","24",5,1.71232876712329
+"Moderately filtered workbook","age","25",1,0.342465753424658
+"Moderately filtered workbook","age","26",7,2.3972602739726
+"Moderately filtered workbook","age","27",10,3.42465753424658
+"Moderately filtered workbook","age","28",3,1.02739726027397
+"Moderately filtered workbook","age","31",2,0.684931506849315
+"Moderately filtered workbook","gender","Female",122,41.7808219178082
+"Moderately filtered workbook","gender","Male",161,55.1369863013699
+"Moderately filtered workbook","gender","Other",3,1.02739726027397
+"Moderately filtered workbook","gender","Prefer not to say",6,2.05479452054795
+"Moderately filtered workbook","discipline","BBA",9,3.08219178082192
+"Moderately filtered workbook","discipline","BBA (digital technologies)",1,0.342465753424658
+"Moderately filtered workbook","discipline","BBA / E&FB",1,0.342465753424658
+"Moderately filtered workbook","discipline","BBA EFB",1,0.342465753424658
+"Moderately filtered workbook","discipline","BBA in entrepreneurship & family business",1,0.342465753424658
+"Moderately filtered workbook","discipline","Biotechnology",39,13.3561643835616
+"Moderately filtered workbook","discipline","Business Administration",22,7.53424657534247
+"Moderately filtered workbook","discipline","Civil Engineering",23,7.87671232876712
+"Moderately filtered workbook","discipline","Computer Science and Engineering",24,8.21917808219178
+"Moderately filtered workbook","discipline","Data Science",14,4.7945205479452
+"Moderately filtered workbook","discipline","Design",33,11.3013698630137
+"Moderately filtered workbook","discipline","Economics",31,10.6164383561644
+"Moderately filtered workbook","discipline","Electronics and Communication Engineering",17,5.82191780821918
+"Moderately filtered workbook","discipline","Finance",14,4.7945205479452
+"Moderately filtered workbook","discipline","Law",24,8.21917808219178
+"Moderately filtered workbook","discipline","Mechanical Engineering",20,6.84931506849315
+"Moderately filtered workbook","discipline","Psychology",18,6.16438356164384
+"Moderately filtered workbook","level","PhD",10,3.42465753424658
+"Moderately filtered workbook","level","Postgraduate (PG)",27,9.24657534246575
+"Moderately filtered workbook","level","Undergraduate (UG)",255,87.3287671232877

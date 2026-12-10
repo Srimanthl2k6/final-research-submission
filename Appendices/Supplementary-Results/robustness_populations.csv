@@ -1,6 +1,6 @@
 "scenario","n","dissenters"
-"All",328,319
-"Deduplicated",319,313
-"Exclude_near",321,312
-"Exclude_severe",295,292
+"All",292,289
+"Deduplicated",292,289
+"Exclude_near",285,282
+"Exclude_severe",292,289
 "Existing_quality_subset",178,178

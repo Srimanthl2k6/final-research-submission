@@ -46,3 +46,23 @@ PASS: one explicit methodology disclosure and one reference in both report forma
 - This task checked the CSV and worksheet coefficients and symmetry against the authorized estimates. Within the workbook package, only the three specified worksheet XML parts changed, and their changes were limited to the off-diagonal coefficient cells.
 - The presentation cover now carries the three authors and enrollment numbers, degree programme, university and supervisor as stated in the Word report. The submission date was not documented there, so the existing slide placeholder remains. Slides 2–18, speaker notes and all other presentation package components were preserved.
 - The README administrative instructions were updated and the Methodology provenance reference was made clickable. SHA-256 checks verified that the three read-only files were unchanged. Earlier verification findings above describe previous work. No statistical models were rerun during this correction.
+
+## Moderate response-quality reanalysis (10 December 2026)
+
+The authoritative starting commit was `8cb509b9179e4af7b6ef2277288258e6e51b3c92`. The 328-record workbook was preserved with SHA-256 `c543ecbbbf521e881b73315756f9a304e7aebb051c4aff01fa92ae4432b13fab`. Fixed post-collection rules marked 14 exact duplicates and 33 severe-pattern records, with 11 overlapping and zero invalid responses. The rule union excluded 36, retaining 292 in workbook order with values unchanged.
+
+Reproduction checks against the original analysis covered all 16 focal and exploratory primary estimates and raw and Holm p-values, all 60 construct correlations, six raw alphas, six ordinal omegas, polychoric eigenvalues, and ordinal CFA fit and loadings. The filtered reanalysis reran the measurement, correlation, model, diagnostics and sensitivity stages. All ten planned CFA models converged and passed their admissibility checks. Ordinal correlations used the existing continuity diagnostic, including sparse-cell warnings. The four method-specific correlation matrices were independently reconciled against the long-form estimates.
+
+Checked the tables in the statistical workbooks against CSV values, the 11 affected display tables in Word and PDF against the ordered table values, rendered page bounds, and updated relative links. Visually reviewed affected pages of the rendered main report, summaries, methods and standalone Word documents. H2, H6, H10 and H12 changed from inconclusive to not supported. H15 remains incomplete. The historical verification entries above and the provenance statement were preserved. The checkpoint has not been committed or pushed.
+
+## Finalization review (10 December 2026)
+
+Recomputed the fixed exclusion flags from the original workbook without rerunning statistical models. The 14 duplicate flags and 33 severe-pattern flags overlapped in 11 rows. Zero records failed value validity. The union excluded 36 and retained 292. The retained records matched the original item and demographic values in order. The original workbook matched its recorded SHA-256.
+
+Repeated the stored numerical consistency checks, including the four correlation matrices, 11 updated display tables, and final hypothesis classifications. Compared 34,531 mapped Statistical-results workbook cells and 9,015 mapped Data-quality-audit workbook cells with their corresponding CSVs. Spot-checked rendered pages, including affected tables, figures, the abstract and conclusion, and resolved relative links in the current submission documentation. The ordinal sparse-cell limitation remains.
+
+GitHub main matched the starting commit. The repository was public at the time of finalization. Publication of the new respondent-level workbook and row-linked exclusion audit was held pending an authorized access arrangement. No files were staged, committed or pushed. Existing provenance documentation was preserved.
+
+## Aggregate-only public release
+
+The three respondent-level files were moved to controlled local storage. The original workbook was removed from the current public branch, and the filtered workbook and row-level audit were withheld. Earlier Git revisions may still contain the original workbook. Public documents describe dataset availability and retain aggregate exclusion counts and the validated numerical outputs. No statistical analysis was rerun.

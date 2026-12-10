@@ -11,3 +11,10 @@ The authoritative provenance record is [Data-Provenance-Statement.md](../Data-Pr
 | [Methodology PDF](Methodology.pdf) and [source correction notes](Source-Correction-Notes.md) | Scoring, analysis specifications and decisions |
 | [Source-verification counts](Source-Verification-Aggregates.csv) | Aggregate source checks |
 | [Submission verification](Submission-Verification.md) | Documentation and numerical consistency checks |
+
+## Moderate reanalysis
+
+- [Reanalysis record, filtration criteria and aggregate exclusion counts](Moderate-Reanalysis.md)
+- The original and filtered response workbooks and row-level audit are retained locally under controlled access.
+- [Original and filtered estimates](Original-vs-Filtered-Results.csv) and [hypothesis comparison](Original-vs-Filtered-Hypotheses.csv)
+- [Research report](../Research-Report.pdf), [display tables](../Tables/), and [figures](../Figures/)

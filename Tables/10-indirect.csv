@@ -1,5 +1,5 @@
 Analysis,Path,n,a × b,95% bootstrap CI,Holm p,Final classification
-H13,DRES → PWB,319,−0.148,"[−0.213, −0.093]",3.4e-09,Supported
-H14,DRES → FS,319,−0.246,"[−0.344, −0.157]",3.4e-09,Supported
-H15_PWB,CE → PWB,328,0.061,"[0.016, 0.120]",.007,Exploratory
-H15_FS,CE → FS,328,0.022,"[−0.002, 0.051]",.108,Exploratory
+H13,DRES → PWB,289,−0.123,"[−0.188, −0.065]",6.4e-06,Supported
+H14,DRES → FS,289,−0.174,"[−0.263, −0.094]",6.4e-06,Supported
+H15_PWB,CE → PWB,292,0.019,"[0.001, 0.045]",.059,Exploratory
+H15_FS,CE → FS,292,0.022,"[−0.001, 0.054]",.059,Exploratory

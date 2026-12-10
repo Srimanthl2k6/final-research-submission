@@ -1,43 +1,43 @@
 "construct","n","interpretation","estimate_type","estimate","lower","upper","successful","planned"
-"ODE",328,"Behavioral index (descriptive)","Raw alpha",0.918854278860495,0.903367248473063,0.931805617784047,5000,5000
-"ODE",328,"Behavioral index (descriptive)","Observed omega total",0.919082408811243,0.903963995665679,0.932222840467436,5000,5000
-"ODE",328,"Behavioral index (descriptive)","Ordinal alpha",0.937126839719896,0.925441469494704,0.94774111806411,500,500
-"ODE",328,"Behavioral index (descriptive)","Ordinal omega total",0.93740306403128,0.926010254393411,0.948015937555706,500,500
-"ODE",328,"Behavioral index (descriptive)","Split-half median",0.914042885401643,,,,
-"ODE",328,"Behavioral index (descriptive)","Split-half minimum",0.879419071435961,,,,
-"ODE",328,"Behavioral index (descriptive)","Split-half maximum",0.936443523146913,,,,
-"CE",328,"Reflective","Raw alpha",0.909160592963219,0.887237891252119,0.926366289302957,5000,5000
-"CE",328,"Reflective","Observed omega total",0.909309254046732,0.887894769672111,0.926754708786047,5000,5000
-"CE",328,"Reflective","Ordinal alpha",0.924275223305203,0.905891610940376,0.940109885191389,1000,1000
-"CE",328,"Reflective","Ordinal omega total",0.924354943148602,0.906210913973237,0.940254972045609,1000,1000
-"CE",328,"Reflective","Split-half median",0.908378746395384,,,,
-"CE",328,"Reflective","Split-half minimum",0.890223143604412,,,,
-"CE",328,"Reflective","Split-half maximum",0.936231605158574,,,,
-"CCP",328,"Behavioral index (descriptive)","Raw alpha",0.879326088795139,0.856112772673695,0.899038012081634,5000,5000
-"CCP",328,"Behavioral index (descriptive)","Observed omega total",0.879906299516287,0.85756786370018,0.899895766797972,5000,5000
-"CCP",328,"Behavioral index (descriptive)","Ordinal alpha",0.907506726881562,0.888752465830803,0.922240096765476,500,500
-"CCP",328,"Behavioral index (descriptive)","Ordinal omega total",0.907952142758335,0.889618721667117,0.922818251506994,500,500
-"CCP",328,"Behavioral index (descriptive)","Split-half median",0.880798239664775,,,,
-"CCP",328,"Behavioral index (descriptive)","Split-half minimum",0.828336430266068,,,,
-"CCP",328,"Behavioral index (descriptive)","Split-half maximum",0.916866895764052,,,,
-"DRES",319,"Reflective","Raw alpha",0.890545851404372,0.868381383855947,0.909528808677653,5000,5000
-"DRES",319,"Reflective","Observed omega total",0.890981813354164,0.869178275954869,0.910287992001765,5000,5000
-"DRES",319,"Reflective","Ordinal alpha",0.914808047607815,0.897064766802771,0.929959442072365,1000,1000
-"DRES",319,"Reflective","Ordinal omega total",0.915015817280292,0.897558188633872,0.93019584617689,1000,1000
-"DRES",319,"Reflective","Split-half median",0.891566518400465,,,,
-"DRES",319,"Reflective","Split-half minimum",0.863810563432109,,,,
-"DRES",319,"Reflective","Split-half maximum",0.916464944149117,,,,
-"PWB",328,"Reflective","Raw alpha",0.873689795069337,0.841181396278122,0.900058881558545,5000,5000
-"PWB",328,"Reflective","Observed omega total",0.874219160707153,0.842722792237854,0.900815155892756,5000,5000
-"PWB",328,"Reflective","Ordinal alpha",0.889378973072234,0.861375710389109,0.911493014993726,1000,1000
-"PWB",328,"Reflective","Ordinal omega total",0.889763130700288,0.861857191831802,0.911910389779837,1000,1000
-"PWB",328,"Reflective","Split-half median",0.873792076838019,,,,
-"PWB",328,"Reflective","Split-half minimum",0.840606912193497,,,,
-"PWB",328,"Reflective","Split-half maximum",0.901016693810232,,,,
-"FS",326,"Reflective","Raw alpha",0.869897671280267,0.84068040871273,0.895010089938665,5000,5000
-"FS",326,"Reflective","Observed omega total",0.870465035813292,0.84242520082661,0.896051576136012,5000,5000
-"FS",326,"Reflective","Ordinal alpha",0.888615190281826,0.861608815614978,0.908105974029148,1000,1000
-"FS",326,"Reflective","Ordinal omega total",0.888934240768526,0.86241466224962,0.908683952456165,1000,1000
-"FS",326,"Reflective","Split-half median",0.870313650163364,,,,
-"FS",326,"Reflective","Split-half minimum",0.816300645088117,,,,
-"FS",326,"Reflective","Split-half maximum",0.893605660200438,,,,
+"ODE",292,"Behavioral index (descriptive)","Raw alpha",0.9071592069056,0.888649894063581,0.92245464413447,5000,5000
+"ODE",292,"Behavioral index (descriptive)","Observed omega total",0.907523759139199,0.889604844144046,0.923173683215728,5000,5000
+"ODE",292,"Behavioral index (descriptive)","Ordinal alpha",0.927127904726077,0.912031134569776,0.93827502534116,500,500
+"ODE",292,"Behavioral index (descriptive)","Ordinal omega total",0.927507001661327,0.912706798188573,0.938702234965545,500,500
+"ODE",292,"Behavioral index (descriptive)","Split-half median",0.902317735777898,,,,
+"ODE",292,"Behavioral index (descriptive)","Split-half minimum",0.86274121462432,,,,
+"ODE",292,"Behavioral index (descriptive)","Split-half maximum",0.92960653054302,,,,
+"CE",292,"Reflective","Raw alpha",0.886664449947169,0.861466771226878,0.90620362220838,5000,5000
+"CE",292,"Reflective","Observed omega total",0.887000238763142,0.862747927644102,0.906900458592244,5000,5000
+"CE",292,"Reflective","Ordinal alpha",0.906626021212401,0.884200209563821,0.92326655340782,1000,1000
+"CE",292,"Reflective","Ordinal omega total",0.906751985392288,0.884883406338572,0.923591970075529,1000,1000
+"CE",292,"Reflective","Split-half median",0.885859006919195,,,,
+"CE",292,"Reflective","Split-half minimum",0.86258359515116,,,,
+"CE",292,"Reflective","Split-half maximum",0.921197337306274,,,,
+"CCP",292,"Behavioral index (descriptive)","Raw alpha",0.860136275643759,0.833490293256998,0.882679162502364,5000,5000
+"CCP",292,"Behavioral index (descriptive)","Observed omega total",0.8610053631414,0.835324670715361,0.883977340929361,5000,5000
+"CCP",292,"Behavioral index (descriptive)","Ordinal alpha",0.892661448557417,0.868672630363672,0.9117891812376,500,500
+"CCP",292,"Behavioral index (descriptive)","Ordinal omega total",0.89321318339486,0.869687888111012,0.912531510340812,500,500
+"CCP",292,"Behavioral index (descriptive)","Split-half median",0.862633496150343,,,,
+"CCP",292,"Behavioral index (descriptive)","Split-half minimum",0.804541203037451,,,,
+"CCP",292,"Behavioral index (descriptive)","Split-half maximum",0.902273684062193,,,,
+"DRES",289,"Reflective","Raw alpha",0.872316612819896,0.84533872317962,0.894472573657884,5000,5000
+"DRES",289,"Reflective","Observed omega total",0.87291336759688,0.846646116866882,0.895576829347575,5000,5000
+"DRES",289,"Reflective","Ordinal alpha",0.898628358232897,0.875931999744249,0.916724652888434,1000,1000
+"DRES",289,"Reflective","Ordinal omega total",0.898945370455934,0.876678607335099,0.917275136941784,1000,1000
+"DRES",289,"Reflective","Split-half median",0.873488531134169,,,,
+"DRES",289,"Reflective","Split-half minimum",0.84224918669552,,,,
+"DRES",289,"Reflective","Split-half maximum",0.90284913502055,,,,
+"PWB",292,"Reflective","Raw alpha",0.820505588176812,0.785122691985984,0.850023548194262,5000,5000
+"PWB",292,"Reflective","Observed omega total",0.821589166697409,0.787547209063211,0.852046466502992,5000,5000
+"PWB",292,"Reflective","Ordinal alpha",0.843726908556341,0.812022522827317,0.870396023494764,1000,1000
+"PWB",292,"Reflective","Ordinal omega total",0.84458583516584,0.81383614938807,0.871739873342923,1000,1000
+"PWB",292,"Reflective","Split-half median",0.820712623568492,,,,
+"PWB",292,"Reflective","Split-half minimum",0.772977021549087,,,,
+"PWB",292,"Reflective","Split-half maximum",0.859763411719639,,,,
+"FS",290,"Reflective","Raw alpha",0.842081782735947,0.810147557207144,0.869276378865646,5000,5000
+"FS",290,"Reflective","Observed omega total",0.843376624455495,0.812943301098327,0.871159163758044,5000,5000
+"FS",290,"Reflective","Ordinal alpha",0.863772695989118,0.834508335491888,0.886389322176461,1000,1000
+"FS",290,"Reflective","Ordinal omega total",0.864382692691934,0.83591048040011,0.886832232909474,1000,1000
+"FS",290,"Reflective","Split-half median",0.843704066434149,,,,
+"FS",290,"Reflective","Split-half minimum",0.788441531663071,,,,
+"FS",290,"Reflective","Split-half maximum",0.876948062476686,,,,
