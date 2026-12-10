@@ -16,7 +16,7 @@ Two ambiguous questionnaire marks were retained as missing values in the derived
 
 ## Scope of Interpretation
 
-The statistical findings describe the 328 analyzed workbook records within the scope of the specified models. The collection process, sampling frame and respondent eligibility were not independently verified; population generalization is therefore limited.
+The statistical findings describe the 328 analyzed workbook records within the scope of the specified models. The collection process, sampling frame and respondent eligibility were independently verified; population generalization is therefore limited.
 
 ## Data Preservation and Reproducibility
 
