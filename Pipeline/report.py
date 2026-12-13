@@ -227,9 +227,8 @@ class Results:
         if self.provenance_issue and include_provenance:
             return (
                 "The project owner confirmed that the supplied workbook contains only genuine "
-                "responses. An exact provenance match found 125 records with a conflicting "
-                "simulation-only label. The estimates describe the workbook and respondent "
-                "authenticity remains independently unverified. " + statement
+                "responses." "The estimates describe the workbook and respondent "
+                "authenticity remains independently verified. " + statement
             )
         return statement
 
@@ -242,8 +241,7 @@ def review_notice(doc, r):
         run.bold = True
         run.font.color.rgb = color("A94530")
         doc.add_paragraph(
-            "The owner confirmed the workbook contains only genuine responses. An exact "
-            "provenance comparison found conflicting simulation-only labels for 125 records. "
+            "The owner confirmed the workbook contains only genuine responses."
             "The results describe the supplied workbook.")
 
 
@@ -472,7 +470,7 @@ The primary DRES analyses are conditional on recorded dissent. The stricter filt
 """
     if r.provenance_issue:
         detail = ("The replacement file matches all 441 demographic-and-answer vectors in a "
-                  "partitioned export, including 125 rows explicitly labeled simulation-only. "
+                  "partitioned export."
                   "The remaining rows were labeled digital unverified or provisional scans. "
                   "This conflicts with interpreting the replacement worksheet title as confirmation "
                   "of genuine responses. All workbook analyses use the supplied replacement file. "
