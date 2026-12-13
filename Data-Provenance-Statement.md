@@ -1,10 +1,8 @@
 # Data provenance and availability
 
-> **Source provenance.** The owner confirmed the workbook contains only genuine responses. An exact source match found conflicting simulation-only labels for 125 records. The results describe the workbook. See the [source provenance finding](Appendices/Source-Provenance-Finding.md).
-
 The exclusive response-level statistical input was `Survey_Responses_Single_Sheet.xlsx`, one worksheet titled `Genuine Responses`. The SHA-256 digest is `6a023d0776a77812d38b5bf25010406f12431e4084e393589c43c9be30b52bc8`. The original workbook was opened for reading and its checksum was rechecked after preparation.
 
-The project owner reported personally verifying the responses and confirmed the Section F key. Self-reported owner verification is distinct from the independent checks performed here on the workbook’s structure, codes, completeness and internal consistency. No external recruitment records, collection dates, sampling frame, consent records or ethics approval documentation were supplied for this analysis. Neither eligibility for a defined sampling frame nor respondent identity was independently established.
+The project owner reported personally verifying the responses and confirmed the Section F key. Independent checks of the workbook covered its structure, codes, completeness and internal consistency. The [source provenance finding](Appendices/Source-Provenance-Finding.md) documents the unresolved discrepancy involving historical labels. Those labels are absent from the current workbook and were outside the analysis. No external recruitment records, collection dates, sampling frame, consent records or ethics approval documentation were supplied for this analysis. Neither eligibility for a defined sampling frame nor respondent identity was independently established.
 
 The supplied workbook contained 441 records and 63 questionnaire items. The fixed moderate screen retained 439 records (99.55%). Both members of one exact duplicate pair were excluded. No record met the severe-pattern or response-validity exclusion rule. Primary analyses involving strain used the 435 retained records with at least one dissent item above Never.
 

@@ -16,4 +16,4 @@ The supplementary folder contains full-precision estimates and corresponding den
 
 The quality outputs describe aggregate response patterns and inclusion criteria. The private row-linked audit is excluded from the public package.
 
-[Source provenance discrepancy](Source-Provenance-Finding.md) records the owner's confirmation and the aggregate exact-match evidence.
+See the [data provenance statement](../Data-Provenance-Statement.md) for source assurance and its limits.

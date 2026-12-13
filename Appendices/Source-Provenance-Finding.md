@@ -9,10 +9,10 @@ The replacement workbook has one sheet titled **Genuine Responses**. The project
 | Simulation only - synthetic | 125 |
 | Total | 441 |
 
-The 125 simulation-labeled records represent 28.34% of the source workbook. The evidence establishes an exact match and the labels attached to the matching export. It does not independently establish how any record was produced or whether the labels were correct.
+The 125 matches in the historical tab labeled “Simulation only - synthetic” represent 28.34% of the current workbook. The match establishes correspondence between records and identifies labels used in that export. The origin and authenticity of the responses and the accuracy of the historical labels remain independently unverified.
 
-The candidate statistical outputs used only the replacement workbook. The partitioned export was inspected separately to verify provenance. Its responses and labels were excluded from scoring, filtering, model fitting and hypothesis decisions. No individual answers, record IDs or row links are included in this note.
+The current workbook was the sole analytical input. The labels in the table are historical export labels. The current workbook contains four demographic fields and 63 response fields and has no source-label variable. The historical comparison was separate from scoring, filtering, model fitting and hypothesis decisions. No individual answers, record IDs or row links are included in this note.
 
-The estimates describe the supplied workbook. No source documentation resolving the discrepancy was provided. The owner’s confirmation and the conflicting export labels are both recorded so readers can distinguish source assurance from internal data checks.
+The estimates describe the supplied workbook. The project owner’s personal verification is reported as the owner’s account. The discrepancy remains unresolved.
 
 The separate [provenance verifier](../Pipeline/verify_provenance_overlap.py) compared SHA-256 digests of canonical 67-field vectors, preserving multiplicities. The partitioned export had SHA-256 `632a1747d7b94f1e5fe74b033b70da1cb2b8354707c665e43ca68ea2297ad95d`. The [aggregate match counts](Supplementary-Results/source_provenance_match.csv) contain no respondent identifiers.

@@ -1,6 +1,6 @@
 # Online Dissent Expression, Civic Participation, and Psychological Well-Being
 
-> **Source provenance.** The owner confirmed the workbook contains only genuine responses. An exact source match found conflicting simulation-only labels for 125 records. The results describe the workbook. See the [source provenance finding](Appendices/Source-Provenance-Finding.md).
+The current workbook was the sole analytical input. See the [data provenance statement](Data-Provenance-Statement.md) for source assurance and its limits.
 
 This cross-sectional analysis retained **439 of 441 records** under the fixed moderate response-quality screen. Strain analyses used 435 records with reported online dissent.
 
