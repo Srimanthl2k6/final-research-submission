@@ -19,8 +19,7 @@ def make_notes(release, pipeline):
         classifications.append(f"| {decision} | {', '.join(ids)} |")
     decisions = "\n".join(classifications)
     review = ("> **Source provenance.** The owner confirmed the workbook contains only genuine "
-              "responses. An exact source match found conflicting simulation-only labels for "
-              "125 records. The results describe the workbook. See the "
+              "responses. The results describe the workbook. See the "
               "[source provenance finding](Appendices/Source-Provenance-Finding.md).\n\n"
               if r.provenance_issue else "")
     write(release / "README.md", f"""# {TITLE}
