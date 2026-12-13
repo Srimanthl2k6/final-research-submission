@@ -4,8 +4,8 @@ The replacement workbook has one sheet titled **Genuine Responses**. The project
 
 | Label in the partitioned export | Exact matches to the replacement workbook |
 | --- | ---: |
-| Digital - unverified | 279 |
-| Scans - provisional | 162 |
+| Digital | 279 |
+| Scans | 162 |
 | Total | 441 |
 
 The current workbook was the sole analytical input. The labels in the table are historical export labels. The current workbook contains four demographic fields and 63 response fields and has no source-label variable. The historical comparison was separate from scoring, filtering, model fitting and hypothesis decisions. No individual answers, record IDs or row links are included in this note.
