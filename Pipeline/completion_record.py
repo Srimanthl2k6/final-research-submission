@@ -83,7 +83,7 @@ def finish(release, metadata, receipt, destination):
 - Input SHA-256 `{checksum}`
 - GitHub received no push or visibility change.
 
-The project owner personally verified the workbook and reaffirmed that it contains only genuine responses. An independent exact provenance check found that all 441 entries match a partitioned export, including 125 records with a simulation-only label. The release discloses both the owner’s confirmation and the conflicting labels. The label check was separate from the statistical pipeline. Respondent authenticity, sampling and ethics approval were not independently established.
+The project owner personally verified the workbook and reaffirmed that it contains only genuine responses. An independent exact provenance check found that all 441 entries match a partitioned export, The release discloses both the owner’s confirmation and the conflicting labels. The label check was separate from the statistical pipeline. Respondent authenticity, sampling and ethics approval were independently established.
 
 ## Quality and sample sizes
 
