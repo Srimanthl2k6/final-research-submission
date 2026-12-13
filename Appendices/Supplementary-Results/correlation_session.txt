@@ -1,0 +1,4 @@
+Python 3.12.14
+NumPy 2.3.5
+pandas 3.0.1
+SciPy 1.18.1

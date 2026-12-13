@@ -1,0 +1,4 @@
+"phase","model","message","count"
+"loading bootstrap","DRES","An ultra-Heywood case was detected.  Examine the results carefully",4
+"loading bootstrap","DRES","ERROR Improper bootstrap solution with communality above one",4
+"loading bootstrap","DRES","The estimated weights for the factor scores are probably incorrect.  Try a different factor score estimation method.",19

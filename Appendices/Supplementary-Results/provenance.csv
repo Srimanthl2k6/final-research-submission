@@ -1,0 +1,6 @@
+field,value
+filename,Survey_Responses_Single_Sheet.xlsx
+sha256,6a023d0776a77812d38b5bf25010406f12431e4084e393589c43c9be30b52bc8
+worksheet,Genuine Responses
+section_f_key,Owner confirmed 1 = Strongly disagree; 7 = Strongly agree
+source_assurance,"Project owner verified responses; independent review covered workbook structure, codes and consistency only."

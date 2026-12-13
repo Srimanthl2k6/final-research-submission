@@ -1,0 +1,6 @@
+__pycache__/
+.Rhistory
+.RData
+node_modules/
+.venv/
+*.tmp

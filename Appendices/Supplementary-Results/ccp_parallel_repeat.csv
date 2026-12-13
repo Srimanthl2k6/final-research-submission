@@ -1,0 +1,3 @@
+"reference","observed_second_root","threshold_95","draws","second_root_exceeds_threshold"
+"Main","0.30187195779165915","0.35734386354097475",200,FALSE
+"Independent repeat","0.30187195779165915","0.33356889087209296",400,FALSE

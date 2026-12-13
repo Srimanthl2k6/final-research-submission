@@ -1,0 +1,15 @@
+H1: Online dissent expression is associated with psychological well-being.
+H2: Online dissent expression is associated with flourishing.
+H3: Online dissent expression is positively associated with dissent-related emotional strain among dissenters.
+H4: Dissent-related emotional strain is negatively associated with psychological well-being.
+H5: Dissent-related emotional strain is negatively associated with flourishing.
+H6: Collective efficacy is positively associated with psychological well-being.
+H7: Collective efficacy is positively associated with flourishing.
+H8: Online dissent expression is positively associated with civic and collective participation.
+H9: Civic and collective participation is associated with psychological well-being.
+H10: Civic and collective participation is associated with flourishing.
+H11: Collective efficacy moderates the association between online dissent expression and psychological well-being.
+H12: Collective efficacy moderates the association between online dissent expression and flourishing.
+H13: Dissent-related emotional strain statistically accounts for part of the association between online dissent expression and psychological well-being.
+H14: Dissent-related emotional strain statistically accounts for part of the association between online dissent expression and flourishing.
+H15: Collective efficacy statistically accounts for part of the association between online

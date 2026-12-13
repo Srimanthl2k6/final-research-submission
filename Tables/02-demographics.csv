@@ -1,0 +1,153 @@
+sample,field,category,n,percentage
+source,Age,18,99,22.448979591836736
+source,Age,19,81,18.367346938775512
+source,Age,20,74,16.780045351473923
+source,Age,21,59,13.378684807256235
+source,Age,23,49,11.11111111111111
+source,Age,22,43,9.750566893424036
+source,Age,27,10,2.2675736961451247
+source,Age,17,8,1.8140589569160999
+source,Age,26,7,1.5873015873015872
+source,Age,24,5,1.1337868480725624
+source,Age,28,3,0.6802721088435374
+source,Age,31,2,0.45351473922902497
+source,Age,25,1,0.22675736961451248
+source,Gender,Male,233,52.83446712018141
+source,Gender,Female,193,43.764172335600904
+source,Gender,Prefer not to say,10,2.2675736961451247
+source,Gender,Other,5,1.1337868480725624
+source,Discipline,Biotechnology,39,8.843537414965986
+source,Discipline,BBA,36,8.16326530612245
+source,Discipline,Design,33,7.482993197278912
+source,Discipline,Economics,31,7.029478458049887
+source,Discipline,Law,24,5.442176870748299
+source,Discipline,Computer Science and Engineering,24,5.442176870748299
+source,Discipline,Civil Engineering,23,5.215419501133787
+source,Discipline,Business Administration,22,4.988662131519274
+source,Discipline,Mechanical Engineering,20,4.535147392290249
+source,Discipline,Psychology,18,4.081632653061225
+source,Discipline,Electronics and Communication Engineering,17,3.854875283446712
+source,Discipline,Data Science,14,3.1746031746031744
+source,Discipline,Finance,14,3.1746031746031744
+source,Discipline,B.A. Journalism & Mass Communication,13,2.947845804988662
+source,Discipline,B.Des,13,2.947845804988662
+source,Discipline,B.Tech Civil Engineering,10,2.2675736961451247
+source,Discipline,B.Tech Mechanical Engineering,9,2.0408163265306123
+source,Discipline,B.Tech Computer Science & Engineering,7,1.5873015873015872
+source,Discipline,B.Tech CSE,6,1.3605442176870748
+source,Discipline,BBA in Entrepreneurship & Family Business,5,1.1337868480725624
+source,Discipline,B.Tech Computational Biology,5,1.1337868480725624
+source,Discipline,B.Arch,4,0.9070294784580499
+source,Discipline,B.Tech Computation & Mathematics,4,0.9070294784580499
+source,Discipline,B.Tech Electronics & Communication Engineering,4,0.9070294784580499
+source,Discipline,B.Tech Biotechnology,3,0.6802721088435374
+source,Discipline,B.A. LL.B. (Honours),3,0.6802721088435374
+source,Discipline,B.Tech Nanotechnology,2,0.45351473922902497
+source,Discipline,BA LLB,2,0.45351473922902497
+source,Discipline,B.Tech Information Technology,2,0.45351473922902497
+source,Discipline,B.Tech Artificial Intelligence,2,0.45351473922902497
+source,Discipline,B.Tech CSE AI and ML,2,0.45351473922902497
+source,Discipline,B.Tech Mechatronics,2,0.45351473922902497
+source,Discipline,MBA,2,0.45351473922902497
+source,Discipline,B.Tech Aerospace Engineering,2,0.45351473922902497
+source,Discipline,B.Tech ECE,2,0.45351473922902497
+source,Discipline,B.Tech Computation & Media,2,0.45351473922902497
+source,Discipline,BBA - Digital Technologies,1,0.22675736961451248
+source,Discipline,SOM,1,0.22675736961451248
+source,Discipline,BBA (applied economics and finance),1,0.22675736961451248
+source,Discipline,BBA - Economics & finance,1,0.22675736961451248
+source,Discipline,BBA (digital technologies),1,0.22675736961451248
+source,Discipline,BBA [Digital Technologies],1,0.22675736961451248
+source,Discipline,BBA - E&FB,1,0.22675736961451248
+source,Discipline,BBA / E&FB,1,0.22675736961451248
+source,Discipline,BBA in entrepreneurship & family business,1,0.22675736961451248
+source,Discipline,BBA EFB,1,0.22675736961451248
+source,Discipline,BBA E&FB,1,0.22675736961451248
+source,Discipline,"BBA, Entrepreneurship & Family Business",1,0.22675736961451248
+source,Discipline,Business BBA,1,0.22675736961451248
+source,Discipline,B.Sc Biotechnology,1,0.22675736961451248
+source,Discipline,BA Psychology,1,0.22675736961451248
+source,Discipline,B.Tech EEE,1,0.22675736961451248
+source,Discipline,B.Des Fashion Design,1,0.22675736961451248
+source,Discipline,B.Tech AI and Data Science,1,0.22675736961451248
+source,Discipline,B.Des Product Design,1,0.22675736961451248
+source,Discipline,BBA LLB,1,0.22675736961451248
+source,Study level,Undergraduate (UG),402,91.15646258503402
+source,Study level,Postgraduate (PG),29,6.575963718820861
+source,Study level,PhD,10,2.2675736961451247
+primary,Age,18,99,22.55125284738041
+primary,Age,19,79,17.995444191343964
+primary,Age,20,74,16.856492027334852
+primary,Age,21,59,13.439635535307517
+primary,Age,23,49,11.161731207289295
+primary,Age,22,43,9.79498861047836
+primary,Age,27,10,2.277904328018223
+primary,Age,17,8,1.8223234624145785
+primary,Age,26,7,1.5945330296127562
+primary,Age,24,5,1.1389521640091116
+primary,Age,28,3,0.683371298405467
+primary,Age,31,2,0.45558086560364464
+primary,Age,25,1,0.22779043280182232
+primary,Gender,Male,233,53.075170842824605
+primary,Gender,Female,191,43.50797266514807
+primary,Gender,Prefer not to say,10,2.277904328018223
+primary,Gender,Other,5,1.1389521640091116
+primary,Discipline,Biotechnology,39,8.883826879271071
+primary,Discipline,BBA,34,7.744874715261959
+primary,Discipline,Design,33,7.517084282460137
+primary,Discipline,Economics,31,7.061503416856492
+primary,Discipline,Law,24,5.466970387243736
+primary,Discipline,Computer Science and Engineering,24,5.466970387243736
+primary,Discipline,Civil Engineering,23,5.239179954441913
+primary,Discipline,Business Administration,22,5.011389521640091
+primary,Discipline,Mechanical Engineering,20,4.555808656036446
+primary,Discipline,Psychology,18,4.100227790432802
+primary,Discipline,Electronics and Communication Engineering,17,3.8724373576309796
+primary,Discipline,Data Science,14,3.1890660592255125
+primary,Discipline,Finance,14,3.1890660592255125
+primary,Discipline,B.A. Journalism & Mass Communication,13,2.9612756264236904
+primary,Discipline,B.Des,13,2.9612756264236904
+primary,Discipline,B.Tech Civil Engineering,10,2.277904328018223
+primary,Discipline,B.Tech Mechanical Engineering,9,2.050113895216401
+primary,Discipline,B.Tech Computer Science & Engineering,7,1.5945330296127562
+primary,Discipline,B.Tech CSE,6,1.366742596810934
+primary,Discipline,BBA in Entrepreneurship & Family Business,5,1.1389521640091116
+primary,Discipline,B.Tech Computational Biology,5,1.1389521640091116
+primary,Discipline,B.Arch,4,0.9111617312072893
+primary,Discipline,B.Tech Computation & Mathematics,4,0.9111617312072893
+primary,Discipline,B.Tech Electronics & Communication Engineering,4,0.9111617312072893
+primary,Discipline,B.Tech Biotechnology,3,0.683371298405467
+primary,Discipline,B.A. LL.B. (Honours),3,0.683371298405467
+primary,Discipline,B.Tech Nanotechnology,2,0.45558086560364464
+primary,Discipline,BA LLB,2,0.45558086560364464
+primary,Discipline,B.Tech Information Technology,2,0.45558086560364464
+primary,Discipline,B.Tech Artificial Intelligence,2,0.45558086560364464
+primary,Discipline,B.Tech CSE AI and ML,2,0.45558086560364464
+primary,Discipline,B.Tech Mechatronics,2,0.45558086560364464
+primary,Discipline,MBA,2,0.45558086560364464
+primary,Discipline,B.Tech Aerospace Engineering,2,0.45558086560364464
+primary,Discipline,B.Tech ECE,2,0.45558086560364464
+primary,Discipline,B.Tech Computation & Media,2,0.45558086560364464
+primary,Discipline,BBA - Digital Technologies,1,0.22779043280182232
+primary,Discipline,SOM,1,0.22779043280182232
+primary,Discipline,BBA (applied economics and finance),1,0.22779043280182232
+primary,Discipline,BBA - Economics & finance,1,0.22779043280182232
+primary,Discipline,BBA (digital technologies),1,0.22779043280182232
+primary,Discipline,BBA [Digital Technologies],1,0.22779043280182232
+primary,Discipline,BBA - E&FB,1,0.22779043280182232
+primary,Discipline,BBA / E&FB,1,0.22779043280182232
+primary,Discipline,BBA in entrepreneurship & family business,1,0.22779043280182232
+primary,Discipline,BBA EFB,1,0.22779043280182232
+primary,Discipline,BBA E&FB,1,0.22779043280182232
+primary,Discipline,"BBA, Entrepreneurship & Family Business",1,0.22779043280182232
+primary,Discipline,Business BBA,1,0.22779043280182232
+primary,Discipline,B.Sc Biotechnology,1,0.22779043280182232
+primary,Discipline,BA Psychology,1,0.22779043280182232
+primary,Discipline,B.Tech EEE,1,0.22779043280182232
+primary,Discipline,B.Des Fashion Design,1,0.22779043280182232
+primary,Discipline,B.Tech AI and Data Science,1,0.22779043280182232
+primary,Discipline,B.Des Product Design,1,0.22779043280182232
+primary,Discipline,BBA LLB,1,0.22779043280182232
+primary,Study level,Undergraduate (UG),400,91.11617312072893
+primary,Study level,Postgraduate (PG),29,6.605922551252847
+primary,Study level,PhD,10,2.277904328018223

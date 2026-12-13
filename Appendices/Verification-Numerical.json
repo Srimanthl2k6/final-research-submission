@@ -1,0 +1,17 @@
+{
+  "workbook_sha256": "6a023d0776a77812d38b5bf25010406f12431e4084e393589c43c9be30b52bc8",
+  "workbook_cells": {
+    "Statistical-results.xlsx": 36158,
+    "Data-quality-audit.xlsx": 650
+  },
+  "document_pages": {
+    "Abstract.pdf": 1,
+    "Executive-Summary.pdf": 1,
+    "One-Page-Research-Summary.pdf": 1,
+    "Research-Report.pdf": 26,
+    "Results-and-Discussion.pdf": 5,
+    "Statistical-Methods-Guide.pdf": 2,
+    "Appendices/Methodology.pdf": 2,
+    "Appendices/Original-Questionnaire.pdf": 4
+  }
+}

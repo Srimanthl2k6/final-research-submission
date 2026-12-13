@@ -1,0 +1,4 @@
+"restricted","expanded","df","chi_square","p","status"
+"DRES1","DRES2",1,"1.4807855659279325","0.22365165366921791","Scaled comparison; unit factor correlation lies at the boundary"
+"DRES1_all","DRES2_all",1,"1.3034997917468669","0.25357493464366959","Scaled comparison; unit factor correlation lies at the boundary"
+"WB1","WB2",1,"17.675020811921971","2.6204532632165714e-05","Scaled comparison; unit factor correlation lies at the boundary"
